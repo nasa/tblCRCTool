@@ -29,7 +29,7 @@
 /*
  * Development Build Macro Definitions
  */
-#define CFE_TS_CRC_BUILD_NUMBER   1 /*!< @brief Number of commits since baseline */
+#define CFE_TS_CRC_BUILD_NUMBER   2
 #define CFE_TS_CRC_BUILD_BASELINE "v7.0.2"
 #define CFE_TS_CRC_BUILD_CODENAME "Draco" /**< @brief: Development: Code name for the current build */
 
